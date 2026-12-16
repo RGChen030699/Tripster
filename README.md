@@ -1,5 +1,7 @@
 # Tripster
 
+![Tripster, a shared place to plan a trip](docs/social-preview.png)
+
 ## Product
 
 Tripster is a shared place for a group to plan a trip. Members create an account with an email address, and that email is the username. A member can create a trip, add travelers who already have accounts, suggest lodging, activities, places to visit, and restaurants, and vote Yes, Maybe, or No. A vote records a preference only. Putting a suggestion on the itinerary takes a separate Add action. Members can schedule an itinerary item on a date inside the trip, with an optional time. They can record a shared expense, choose who shares it, and see an equal split. Shares are integer cents and total the expense exactly. Each member can see what they paid, their share, and their net balance.
